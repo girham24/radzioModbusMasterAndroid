@@ -49,5 +49,3 @@ flutter build apk --debug
 4. Periksa VID/PID (umumnya ATEN `0x0557:0x2008` atau Prolific `0x067B:*`) dan driver `ProlificSerialDriver`.
 5. Tekan **Izinkan** pada dialog izin USB Android, atur Baud Rate/Data Bits/Parity/Stop Bits sesuai slave, lalu tekan **Connect**.
 6. Gunakan tombol **Read Once** untuk uji cepat, atau **Start Poll** untuk polling kontinu sambil memantau frame mentah di **Traffic Monitor**.
-# radzioModbusMasterAndroid
-# radzioModbusMasterAndroid
