@@ -1,0 +1,25 @@
+name: modbus_poll_mobile
+description: Modbus RTU & Modbus TCP Master/Client Android app inspired by Modbus Poll, with USB-Serial (Prolific/ATEN, FTDI, CP210x, CH340) native Kotlin bridge.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.14.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^3.5.0
+  shared_preferences: ^2.5.2
+  path_provider: ^2.1.5
+  share_plus: ^13.3.1
+  wakelock_plus: ^1.8.1
+  intl: ^0.20.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

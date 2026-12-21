@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ATEN / Prolific PL2303 family (e.g. UC232A, UC232A1, PL2303HXD/TA/GT/GS/GL) -->
+    <usb-device vendor-id="1367" product-id="8200" /> <!-- ATEN 0x0557:0x2008 -->
+    <usb-device vendor-id="1367" />                   <!-- ATEN Technology Inc. (all PIDs) -->
+    <usb-device vendor-id="1659" />                   <!-- Prolific Technology Inc. (0x067B) -->
+
+    <!-- FTDI (FT232R, FT231X, FT2232, FT4232) -->
+    <usb-device vendor-id="1027" />                   <!-- 0x0403 -->
+
+    <!-- Silicon Labs CP210x -->
+    <usb-device vendor-id="4292" />                   <!-- 0x10C4 -->
+
+    <!-- QinHeng CH340 / CH341 / CH9102 -->
+    <usb-device vendor-id="6790" />                   <!-- 0x1A86 -->
+
+    <!-- CDC / ACM generic serial adapters -->
+    <usb-device class="2" />
+</resources>
